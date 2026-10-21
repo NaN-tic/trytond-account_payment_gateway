@@ -16,3 +16,5 @@ class Cron(metaclass=PoolMeta):
             ('account.payment.gateway|import_gateway',
                 'Payment Gateway - Import Transactions'),
         ])
+        cls.methods_company_needed.add(
+            'account.payment.gateway|import_gateway')
