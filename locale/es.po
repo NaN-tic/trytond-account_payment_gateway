@@ -175,36 +175,21 @@ msgstr "Devolución"
 
 msgctxt "model:ir.message,text:delete_cancel"
 msgid "Transaction \"%(transaction)s\" must be cancelled before deletion."
-msgstr ""
+msgstr "Cancele la transacción \"%(transaction)s\" antes de eliminarla."
 
 msgctxt "model:ir.message,text:missing_debit_account"
 msgid "Journal \"%(journal)s\" has not got a debit account"
-msgstr ""
+msgstr "El diario \"%(journal)s\" no tiene ninguna cuenta de débito"
 
 msgctxt ""
 "model:ir.model.button,string:account_payment_gateway_import_transactions_button"
 msgid "Import Transactions"
-msgstr ""
-
-msgctxt ""
-"model:ir.model.button,string:account_payment_gateway_transaction_authorized_button"
-msgid "Authorized"
-msgstr "Autorizado"
-
-msgctxt ""
-"model:ir.model.button,string:account_payment_gateway_transaction_cancel_button"
-msgid "Cancel"
-msgstr "Cancelar"
+msgstr "Importar transacciones"
 
 msgctxt ""
 "model:ir.model.button,string:account_payment_gateway_transaction_confirm_button"
 msgid "Confirm"
 msgstr "Confirmar"
-
-msgctxt ""
-"model:ir.model.button,string:account_payment_gateway_transaction_draft_button"
-msgid "Draft"
-msgstr "Borrador"
 
 msgctxt ""
 "model:ir.model.button,string:account_payment_gateway_transaction_pending_button"
@@ -214,7 +199,7 @@ msgstr "Pendiente"
 msgctxt ""
 "model:ir.model.button,string:account_payment_gateway_transaction_refund_button"
 msgid "Refund"
-msgstr ""
+msgstr "Reembolsar"
 
 msgctxt "model:ir.sequence.type,name:sequence_type_payment_gateway"
 msgid "Payment Gateway"
@@ -282,7 +267,7 @@ msgstr "Devolución"
 
 msgctxt "selection:ir.cron,method:"
 msgid "Payment Gateway - Import Transactions"
-msgstr ""
+msgstr "Pasarela de pago - Importar transacciones"
 
 msgctxt "view:account.payment.gateway.transaction:"
 msgid "Are you sure to cancel the transaction?"
@@ -307,3 +292,35 @@ msgstr "Acciones"
 msgctxt "view:account.payment.gateway:"
 msgid "Configuration"
 msgstr "Configuración"
+
+msgctxt "model:account.payment.gateway,string:"
+msgid "Account Payment Gateway"
+msgstr "Pasarela de pago"
+
+msgctxt "model:account.payment.gateway.transaction,string:"
+msgid "Account Payment Gateway Transaction"
+msgstr "Transacción de la pasarela de pago"
+
+msgctxt ""
+"model:ir.model.button,string:account_payment_gateway_transaction_authorized_button"
+msgid "Authorized"
+msgstr "Autorizado"
+
+msgctxt ""
+"model:ir.model.button,string:account_payment_gateway_transaction_cancel_button"
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgctxt ""
+"model:ir.model.button,string:account_payment_gateway_transaction_draft_button"
+msgid "Draft"
+msgstr "Borrador"
+
+msgctxt "model:ir.rule.group,name:rule_group_account_payment_gateway"
+msgid "User in company"
+msgstr "Usuario de la empresa"
+
+msgctxt ""
+"model:ir.rule.group,name:rule_group_account_payment_gateway_transaction"
+msgid "User in company"
+msgstr "Usuario de la empresa"
